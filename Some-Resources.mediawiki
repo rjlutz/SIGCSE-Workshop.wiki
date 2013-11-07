@@ -1,0 +1,2 @@
+=Some Useful Resources=
+*Developing Artist-Centric Tools and Infrastructure for 3D Printing [http://www.blender.org/conference/presentations link to recording]
