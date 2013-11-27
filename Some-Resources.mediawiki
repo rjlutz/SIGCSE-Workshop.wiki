@@ -1,2 +1,3 @@
 =Some Useful Resources=
 *Developing Artist-Centric Tools and Infrastructure for 3D Printing [http://www.blender.org/conference/presentations link to recording]
+*Alumide Design Guidelines on Shapeways [https://www.shapeways.com/materials/alumide-design-guidelines link]
