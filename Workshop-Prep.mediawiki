@@ -4,5 +4,4 @@ Download and install Printrun and slic3r. Printrun is a bundle of python-based a
 *For MacOS running Mavericks, download:
 **the 05Nov2013 version from http://koti.kapsi.fi/~kliment/printrun 
 **the 1-0-0-RC3 version from http://dl.slic3r.org/mac. Open the dmg file and drag the slic3r application to your Applications folder.
-*For MacOS running other versions, if the above doesn't work, visit 
-http://reprap.org/wiki/Printrun and http://slic3r.org/download and follow the instructions for your version of MacOS to download Printrun and slic3r, respectively.
+*For MacOS running other versions, if the above doesn't work, visit http://reprap.org/wiki/Printrun and http://slic3r.org/download and follow the instructions for your version of MacOS to download Printrun and slic3r, respectively.
