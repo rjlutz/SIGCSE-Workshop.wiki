@@ -2,16 +2,16 @@
 
 ==In the News==
 *2013 State of the Union: Obama 3D printing is the future ([http://www.youtube.com/watch?v=Yw1jAdMgsW8 youtube])
-First Flight of 3D Printed Plane ([http://www.youtube.com/watch?v=kRDg4UB9Ajg youtube])
-MIT Students Release Program To 3D-Print High Security Keys ([http://www.forbes.com/sites/andygreenberg/2013/08/03/mit-students-release-program-to-3d-print-high-security-keys/ Forbes])
-Feds defend decision to scrub 3D gun plans from the Internet ([http://www.foxnews.com/tech/2013/05/09/3d-gun-printer-defense-distributed-pull-weapon-specs-off-website FoxNews])
-9 Incredible Objects That Prove 3D Printers Are Totally Worth it ([gizmodo.com%5C5995280%5C9-incredible-objects-that-prove-3d-printers-are-totally-worth-it Gizmodo])
-New Zealander building 3D-printed Aston Martin DB4 ([http://www.foxnews.com/leisure/2013/08/01/new-zealander-building-3d-printed-aston-martin-db4/?intcmp=features FoxNews])
-Designing Confidence (Prosthetics) ([http://documentary.net/designing-confidence/ documentary.net])
-Agricultural Printing ([http://www.creativeapplications.net/processing/avena-test-bed-agricultural-printing-and-altered-landscapes/ creativeapplications.net])
-NASA sending a 3-D printer into space ([http://www.cnn.com/2013/08/13/tech/innovation/nasa-3d-printer/index.html CNN])
-UPS Offers 3D Printing in Stores ([http://mashable.com/2013/08/01/ups-3d-printing/ mashable)
-The Peachy Printer ([http://www.kickstarter.com/projects/117421627/the-peachy-printer-the-first-100-3d-printer-and-sc Kickstarter])
+*First Flight of 3D Printed Plane ([http://www.youtube.com/watch?v=kRDg4UB9Ajg youtube])
+*MIT Students Release Program To 3D-Print High Security Keys ([http://www.forbes.com/sites/andygreenberg/2013/08/03/mit-students-release-program-to-3d-print-high-security-keys/ Forbes])
+*Feds defend decision to scrub 3D gun plans from the Internet ([http://www.foxnews.com/tech/2013/05/09/3d-gun-printer-defense-distributed-pull-weapon-specs-off-website FoxNews])
+*9 Incredible Objects That Prove 3D Printers Are Totally Worth it ([gizmodo.com%5C5995280%5C9-incredible-objects-that-prove-3d-printers-are-totally-worth-it Gizmodo])
+*New Zealander building 3D-printed Aston Martin DB4 ([http://www.foxnews.com/leisure/2013/08/01/new-zealander-building-3d-printed-aston-martin-db4/?intcmp=features FoxNews])
+*Designing Confidence (Prosthetics) ([http://documentary.net/designing-confidence/ documentary.net])
+*Agricultural Printing ([http://www.creativeapplications.net/processing/avena-test-bed-agricultural-printing-and-altered-landscapes/ creativeapplications.net])
+*NASA sending a 3-D printer into space ([http://www.cnn.com/2013/08/13/tech/innovation/nasa-3d-printer/index.html CNN])
+*UPS Offers 3D Printing in Stores ([http://mashable.com/2013/08/01/ups-3d-printing/ mashable)
+*The Peachy Printer ([http://www.kickstarter.com/projects/117421627/the-peachy-printer-the-first-100-3d-printer-and-sc Kickstarter])
 
 
 *Developing Artist-Centric Tools and Infrastructure for 3D Printing [http://www.blender.org/conference/presentations link to recording]
