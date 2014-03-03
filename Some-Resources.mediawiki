@@ -1,28 +1,8 @@
 =Some Useful Resources=
 
-==In the News==
-*Smithsonian X 3D ([http://3d.si.edu/ website])
-*Developing Artist-Centric Tools and Infrastructure for 3D Printing [http://www.blender.org/conference/presentations link to recording]
-*Undetectable Firearms Act ([http://www.foxnews.com/politics/2013/11/29/lawmakers-seek-fix-as-law-limiting-plastic-guns-set-to-expire/ article])
-*[http://www.shapeways.com/model/1538433/venus-de-milo-4-8-quot-tall.html?li=shop-results&materialId=6 Venus de Milo]
-*3D Printed Engagement Ring ([http://www.foxnews.com/tech/2013/12/12/for-that-someone-special-3d-printed-engagement-ring article])
-*Urbee2 Fuel Efficiant 3D Printed Car 9[http://blog.stratasys.com/2013/03/06/3d-printed-car-will-set-new-standard-for-fuel-efficiency/?utm_source=outbrain&utm_medium=widget&utm_campaign=Stratasys_LowCTR&obref=ssys_LowCTR article])
-*Printing a House in 24 Hours ([http://gadgets.ndtv.com/laptops/news/new-giant-3d-printer-can-build-a-house-in-24-hours-470564?site=classic house printing article])
-*Heart Surgery and 3d Printing [http://www.washingtonpost.com/national/health-science/to-help-solve-challenging-cardiac-problems-doctors-at-childrens-press-print/2013/05/13/b2eee214-8d9b-11e2-9838-d62f083ba93f_story.html article])
-
-*2013 State of the Union: Obama 3D printing is the future ([http://www.youtube.com/watch?v=Yw1jAdMgsW8 youtube])
-*First Flight of 3D Printed Plane ([http://www.youtube.com/watch?v=kRDg4UB9Ajg youtube])
-*MIT Students Release Program To 3D-Print High Security Keys ([http://www.forbes.com/sites/andygreenberg/2013/08/03/mit-students-release-program-to-3d-print-high-security-keys/ Forbes])
-*Feds defend decision to scrub 3D gun plans from the Internet ([http://www.foxnews.com/tech/2013/05/09/3d-gun-printer-defense-distributed-pull-weapon-specs-off-website FoxNews])
-*9 Incredible Objects That Prove 3D Printers Are Totally Worth it ([gizmodo.com%5C5995280%5C9-incredible-objects-that-prove-3d-printers-are-totally-worth-it Gizmodo])
-*New Zealander building 3D-printed Aston Martin DB4 ([http://www.foxnews.com/leisure/2013/08/01/new-zealander-building-3d-printed-aston-martin-db4/?intcmp=features FoxNews])
-*Designing Confidence (Prosthetics) ([http://documentary.net/designing-confidence/ documentary.net])
-*Agricultural Printing ([http://www.creativeapplications.net/processing/avena-test-bed-agricultural-printing-and-altered-landscapes/ creativeapplications.net])
-*NASA sending a 3-D printer into space ([http://www.cnn.com/2013/08/13/tech/innovation/nasa-3d-printer/index.html CNN])
-*UPS Offers 3D Printing in Stores ([http://mashable.com/2013/08/01/ups-3d-printing mashable])
-*The Peachy Printer ([http://www.kickstarter.com/projects/117421627/the-peachy-printer-the-first-100-3d-printer-and-sc Kickstarter])
-
-==Other Resources==
+*[http://reprap.org/wiki/Printrun Printrun]
+*[http://www.slic3r.org sl1c3r]
 *[http://makezine.com/volume/guide-to-3d-printing-2014/ MAKE Ultimate Guide to 3D Printing 2014]
+*Developing Artist-Centric Tools and Infrastructure for 3D Printing [http://www.blender.org/conference/presentations link to recording]
 *Alumide Design Guidelines on Shapeways [https://www.shapeways.com/materials/alumide-design-guidelines link]
 
