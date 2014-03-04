@@ -8,10 +8,11 @@ This workshop provides an introduction to three-dimensional (3D) printing. This 
 Full Proposal is [https://github.com/rjlutz/SIGCSE-Workshop/blob/master/SIGCSEWorkshopProposal3DPrinting.pdf here]
 
 ==Resources==
-*Workshop page [http://tinyurl.com/k65jxsm here] (this is just a tinyurl for this page!)
-*List [https://github.com/rjlutz/SIGCSE-Workshop/wiki/Some-Resources here]
-*[https://github.com/rjlutz/SIGCSE-Workshop/wiki/In-the-News In The News] 
 *[https://github.com/rjlutz/SIGCSE-Workshop/wiki/Workshop-Prep Workshop Prep] 
+*[https://github.com/rjlutz/SIGCSE-Workshop/wiki/In-the-News In The News] 
+*List [https://github.com/rjlutz/SIGCSE-Workshop/wiki/Some-Resources here]
+*Workshop page [http://tinyurl.com/k65jxsm here] (this is just a tinyurl for this page!)
+
 
 
 <a rel="license" href="http://creativecommons.org/licenses/by-nc/3.0/deed.en_US"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-nc/3.0/88x31.png" /></a><br /><span xmlns:dct="http://purl.org/dc/terms/" property="dct:title">SIGCSE 3D Printing Workshop </span> by <span xmlns:cc="http://creativecommons.org/ns#" property="cc:attributionName">RLutz/EBrannock</span> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc/3.0/deed.en_US">Creative Commons Attribution-NonCommercial 3.0 Unported License</a>.
