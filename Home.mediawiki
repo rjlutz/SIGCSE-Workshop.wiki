@@ -7,8 +7,8 @@ This workshop provides an introduction to three-dimensional (3D) printing. This 
 ==Resources==
 *[https://github.com/rjlutz/SIGCSE-Workshop/wiki/Workshop-Prep Workshop Prep] 
 *[https://github.com/rjlutz/SIGCSE-Workshop/wiki/In-the-News In The News] 
-*Activities (coming soon)
-*Presentation (coming soon)
+*Presentation [http://1drv.ms/1jQ6Hho pptx] [http://1drv.ms/1jQ6NFS pdf]
+*[http://1drv.ms/1jQ6T07 Activities]
 *Some Resources Listed [https://github.com/rjlutz/SIGCSE-Workshop/wiki/Some-Resources here]
 *Full Proposal is [https://github.com/rjlutz/SIGCSE-Workshop/blob/master/SIGCSEWorkshopProposal3DPrinting.pdf here]
 *Workshop Page [http://tinyurl.com/k65jxsm here] (this is just a tinyurl for this page!)
