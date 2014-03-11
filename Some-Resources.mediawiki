@@ -5,7 +5,7 @@
 *[http://makezine.com/volume/guide-to-3d-printing-2014/ MAKE Ultimate Guide to 3D Printing 2014]
 *Developing Artist-Centric Tools and Infrastructure for 3D Printing [http://www.blender.org/conference/presentations link to recording]
 *Alumide Design Guidelines on Shapeways [https://www.shapeways.com/materials/alumide-design-guidelines link]
-*Mathematica to STL Processing
+*Mathematica to STL Processing (thanks Dan Garcia, UC Berkeley!)
 **Makerhome's [http://makerhome.blogspot.com/2013/12/day-110-rocking-knot.html Day 110 - Rocking knot]
 **The official stl output reference [https://reference.wolfram.com/mathematica/ref/format/STL.html page]
 
